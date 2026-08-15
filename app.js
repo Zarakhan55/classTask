@@ -1,24 +1,18 @@
-let age=15;
-alert("I am " + age + " years old");
+// Q:1 
+alert('welcome to our website! we are glad you are here');
 
-let visitCount = localStorage.getItem("visitCount");
+// Q:2 
+alert('Error! please enter a vald password');
 
-if (visitCount === null) {
-    visitCount = 1;
-} else {
-    visitCount++;
-}
+// Q:3
+ alert('welcome to js land.... \n Happy coding!');
 
-localStorage.setItem("visitCount", visitCount);
+// Q:4
+alert('welcome to js land.... ');
+ alert('Happy coding!');
 
-document.write("<p>You have visited this site " + visitCount + " times</p>");
+// Q:5
+ alert('Hellow...I can run js through my web browsers console')
 
-///////////////////////////////////////////////////////
-let birthYear = 1990;
-
-document.write("My birth year is " + birthYear + "<br>");
-
-let Type = typeof(birthYear);
-
-document.write("Data type of my declared variable is " + Type);
-/////////////////////////////////////////////////////
+// Q:6
+ alert('Welcome to my website!');

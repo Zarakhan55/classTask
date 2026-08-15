@@ -1,14 +1,24 @@
-let firstName, lastName, age;
-let firstName = "Ali", lastName = "Khan", age = 18
+let age=15;
+alert("I am " + age + " years old");
 
-let name;
-let userAge;
-let _count;
-let $total;
-let student1;
-// inllegal
-let 1student;   
-let my-name;    
-let var;        
-let user name;  
-let @email;     
+let visitCount = localStorage.getItem("visitCount");
+
+if (visitCount === null) {
+    visitCount = 1;
+} else {
+    visitCount++;
+}
+
+localStorage.setItem("visitCount", visitCount);
+
+document.write("<p>You have visited this site " + visitCount + " times</p>");
+
+///////////////////////////////////////////////////////
+let birthYear = 1990;
+
+document.write("My birth year is " + birthYear + "<br>");
+
+let Type = typeof(birthYear);
+
+document.write("Data type of my declared variable is " + Type);
+/////////////////////////////////////////////////////
